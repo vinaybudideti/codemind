@@ -4,7 +4,7 @@
 
 > A production-grade RAG application that indexes GitHub repositories and enables natural language Q&A with streaming LLM responses.
 
-![Build](https://github.com/yourusername/codemind/actions/workflows/deploy.yml/badge.svg)
+![Build](https://github.com/vinaybudideti/codemind/actions/workflows/deploy.yml/badge.svg)
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Node](https://img.shields.io/badge/node-20+-green.svg)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue.svg)
